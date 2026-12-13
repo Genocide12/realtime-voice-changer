@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Инструменты изменения голоса и интерактивный гайд по аудио. Часть функций доступна только в настольной версии; подробности и версии — ниже.
+
+**EN.** Voice conversion tools and an interactive audio guide. Some features require the desktop application; see the original version notes below.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/realtime-voice-changer) · [Открыть / Open](https://genocide12.github.io/realtime-voice-changer/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # realtime-voice-changer
 
 ## v2.9 (2026-11-11)
